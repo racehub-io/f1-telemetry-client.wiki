@@ -1,8 +1,8 @@
-# F1 2019 UDP Documentation
+# F1 2019
 
 (please refer to [this post](https://forums.codemasters.com/topic/38920-f1-2019-udp-specification/))
 
-# F1 2018 UDP Documentation
+# F1 2018
 
 ## Packets
 
